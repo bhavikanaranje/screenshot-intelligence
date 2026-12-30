@@ -124,6 +124,17 @@ Backend documentation:
 - Improved dashboard analytics.
 
 ---
+## 📸 Project Screenshots
+
+### Dashboard
+![Dashboard](Screenshot%202026-12-31%20001151.png)
+
+### Screenshot Preview
+![Preview](Screenshot%202026-12-31%20001218.png)
+
+### OCR Text Extraction
+![OCR](Screenshot%202026-12-31%20001626.png)
+
 
 ## 👩‍💻 Developed By
 
@@ -136,3 +147,4 @@ GitHub: https://github.com/bhavikanaranje
 ---
 
 ⭐ If you find this project interesting, consider giving it a star!
+
