@@ -13,7 +13,12 @@ function App() {
   useEffect(() => {
     localStorage.setItem("screenshots", JSON.stringify(screenshots));
   }, [screenshots]);
-
+  useEffect(() => {
+  fetch("https://screenshot-intelligence.onrender.com/health")
+    .then((response) => response.json())
+    .then((data) => console.log("Backend connected:", data))
+    .catch((error) => console.error("Backend connection failed:", error));
+  }, []);
   const uploadFiles = async (e) => {
     const files = Array.from(e.target.files);
     if (!files.length) return;
